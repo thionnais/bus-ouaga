@@ -31,6 +31,7 @@ const stopsById = new Map(stops.map((stop) => [stop.id, stop]));
 const lineColors = [
   "#e63946", "#2a9d8f", "#f4a261", "#457b9d",
   "#8338ec", "#fb5607", "#06a77d", "#6c757d",
+  "#ffbe0b", "#d90368", "#3a86ff", "#7f5539",
 ];
 
 // ===== 3. OUTIL : vérifier qu'un arrêt a des coordonnées GPS =====

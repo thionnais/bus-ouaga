@@ -125,5 +125,85 @@
       "lycee-kolog-naba", "cma-paul-vi", "seminaire-kossoghin",
       "lycee-alliance-chretienne", "pmk", "mosquee-vendredi-pabre"
     ]
+  },
+    {
+    "id": "l2",
+    "number": "2",
+    "category": "urbaine",
+    "from": "Yamtenga",
+    "to": "Terminus Naba Koom",
+    "via": "rond point de la Patte-d'Oie",
+    "stopIds": [
+      "yamtenga-lycee-communal", "katre-yare", "mairie-bogodogo",
+      "village-artisanal", "district-sanitaire-bogodogo", "dr-sonabel",
+      "ouaga-inter", "rond-point-patte-doie", "av-basawarga",
+      "chateau-mogho-naba", "station-oilybia", "grande-mosquee-ouaga",
+      "eglise-assemblees-dieu", "naba-koom"
+    ]
+  },
+    {
+    "id": "l2",
+    "number": "2",
+    "category": "urbaine",
+    "from": "Yamtenga",
+    "to": "Terminus Naba Koom",
+    "via": "rond point de la Patte-d'Oie",
+    "stopIds": [
+      "yamtenga-lycee-communal", "katre-yare", "mairie-bogodogo",
+      "village-artisanal", "district-sanitaire-bogodogo-dr-sonabel",
+      "ouaga-inter", "rond-point-patte-doie", "av-basawarga",
+      "chateau-mogho-naba", "station-oilybia-grande-mosquee",
+      "eglise-assemblees-dieu", "naba-koom"
+    ]
+  },
+    {
+    "id": "l3",
+    "number": "3",
+    "category": "urbaine",
+    "from": "Bissighin",
+    "to": "Terminus zone des écoles",
+    "via": "échangeur du Nord",
+    "stopIds": [
+      "drb-bissighin", "carrefour-rimkieta", "kilwin", "echangeur-du-nord",
+      "marche-baskuy", "kolog-naba", "staf-larle", "place-de-la-nation",
+      "maison-du-peuple", "rond-point-nations-unies", "dg-police-nationale",
+      "zone-des-ecoles"
+    ],
+    "timetable": {
+      "weekday": {
+        "forward": [
+          "05:15", "05:30", "06:00", "06:20", "06:50", "07:30", "08:20", "08:30",
+          "09:10", "09:50", "10:40", "10:50", "12:15", "13:15", "13:50", "14:30",
+          "15:35", "16:10", "17:15", "18:25", "18:30", "19:15", "20:25"
+        ],
+        "backward": [
+          "06:30", "07:10", "07:20", "08:00", "08:40", "09:30", "09:40", "11:00",
+          "12:05", "12:40", "13:20", "14:25", "15:00", "16:05", "17:05", "17:20",
+          "17:40", "18:25", "19:25", "20:25"
+        ]
+      },
+      "saturday": {
+        "forward": [
+          "05:30", "06:00", "06:20", "07:30", "08:20", "08:30", "09:50", "10:40",
+          "10:50", "12:15", "13:15", "13:50", "14:30", "15:35", "16:10", "17:15",
+          "18:25", "18:30", "19:15", "20:25"
+        ],
+        "backward": [
+          "06:30", "07:10", "07:20", "08:40", "09:30", "09:40", "11:00", "12:05",
+          "12:40", "13:20", "14:25", "15:00", "16:05", "17:05", "17:20", "18:25",
+          "19:25", "20:25"
+        ]
+      },
+      "sundayHoliday": {
+        "forward": [
+          "07:00", "08:10", "09:20", "10:30", "12:05", "13:20", "14:30", "15:40",
+          "16:50", "18:00", "19:10"
+        ],
+        "backward": [
+          "08:10", "09:20", "10:30", "12:05", "13:20", "14:30", "15:40", "16:50",
+          "18:00", "19:10"
+        ]
+      }
+    }
   }
 ]

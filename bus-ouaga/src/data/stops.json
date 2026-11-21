@@ -213,7 +213,10 @@
     "id": "staf-cite-brigitte-pros",
     "name": "STAF (cité Brigitte PROS)",
     "lat": 12.37274,
-    "lng": -1.53798
+    "lng": -1.53798,
+    "aliases": [
+      "Staf Larlé"
+    ]
   },
   {
     "id": "marien-ngouabi",
@@ -264,7 +267,10 @@
     "id": "chu-yalgado-ouedraogo",
     "name": "CHU Yalgado Ouédraogo",
     "lat": 12.38289,
-    "lng": -1.50494
+    "lng": -1.50494,
+    "aliases": [
+      "CHU Yalgado"
+    ]
   },
   {
     "id": "enaref",
@@ -306,7 +312,10 @@
     "id": "lycee-kolog-naba",
     "name": "Lycée Kolog Naba",
     "lat": 12.38,
-    "lng": -1.54855
+    "lng": -1.54855,
+    "aliases": [
+      "Kolog naba"
+    ]
   },
   {
     "id": "cma-paul-vi",
@@ -337,5 +346,182 @@
     "name": "Mosquée de vendredi de Pabré",
     "lat": 12.51673,
     "lng": -1.57251
+  },
+  {
+    "id": "yamtenga-lycee-communal",
+    "name": "Yamtenga (lycée communal)",
+    "lat": 12.33923,
+    "lng": -1.4634
+  },
+  {
+    "id": "katre-yare",
+    "name": "Katre Yare",
+    "lat": 12.35049,
+    "lng": -1.48038
+  },
+  {
+    "id": "mairie-bogodogo",
+    "name": "Mairie de Bogodogo",
+    "lat": 12.3515,
+    "lng": -1.48819
+  },
+  {
+    "id": "village-artisanal",
+    "name": "Village artisanal de Ouagadougou",
+    "lat": 12.34946,
+    "lng": -1.48955
+  },
+  {
+    "id": "dr-sonabel",
+    "name": "DR SONABEL"
+  },
+  {
+    "id": "ouaga-inter",
+    "name": "Ouaga inter",
+    "lat": 12.33304,
+    "lng": -1.51404
+  },
+  {
+    "id": "rond-point-patte-doie",
+    "name": "Rond-point de la Patte d'Oie",
+    "lat": 12.33035,
+    "lng": -1.52655
+  },
+  {
+    "id": "av-basawarga",
+    "name": "Av. Basawarga",
+    "lat": 12.33569,
+    "lng": -1.52591
+  },
+  {
+    "id": "chateau-mogho-naba",
+    "name": "Château du Mogho Naba",
+    "lat": 12.35476,
+    "lng": -1.52695
+  },
+  {
+    "id": "eglise-assemblees-dieu",
+    "name": "Église Central des assemblés de Dieu"
+  },
+  {
+    "id": "balkuy",
+    "name": "Balkuy",
+    "lat": 12.30284,
+    "lng": -1.47572
+  },
+  {
+    "id": "trame-accueil-ouaga-2000",
+    "name": "Trame d'accueil Ouaga 2000"
+  },
+  {
+    "id": "camp-baba-sy",
+    "name": "Camp Baba SY",
+    "lat": 12.327,
+    "lng": -1.49661
+  },
+  {
+    "id": "iam-ouaga-2000",
+    "name": "IAM Ouaga 2000"
+  },
+  {
+    "id": "echangeur-du-sud",
+    "name": "Échangeur du Sud",
+    "lat": 12.33308,
+    "lng": -1.50724
+  },
+  {
+    "id": "plan-burkina",
+    "name": "Plan Burkina",
+    "lat": 12.33482,
+    "lng": -1.4999
+  },
+  {
+    "id": "petrofa-zad",
+    "name": "PETROFA ZAD",
+    "lat": 12.33632,
+    "lng": -1.5081
+  },
+  {
+    "id": "gare-rahimo",
+    "name": "Gare Rahimo",
+    "lat": 12.34239,
+    "lng": -1.50623
+  },
+  {
+    "id": "clinique-sandof",
+    "name": "Clinique Sandof",
+    "lat": 12.35975,
+    "lng": -1.49473
+  },
+  {
+    "id": "saint-camille",
+    "name": "Saint Camille",
+    "lat": 12.36724,
+    "lng": -1.49397
+  },
+  {
+    "id": "alimentation-la-surface",
+    "name": "Alimentation la surface",
+    "lat": 12.37566,
+    "lng": -1.49379
+  },
+  {
+    "id": "marche-zogona",
+    "name": "Marché de Zogona",
+    "lat": 12.37955,
+    "lng": -1.4935
+  },
+  {
+    "id": "zone-du-bois",
+    "name": "Zone du Bois",
+    "lat": 12.38605,
+    "lng": -1.49328
+  },
+  {
+    "id": "drb-bissighin",
+    "name": "DRB Bissighin",
+    "lat": 12.39854,
+    "lng": -1.61363
+  },
+  {
+    "id": "carrefour-rimkieta",
+    "name": "Carrefour Rimkieta",
+    "lat": 12.39094,
+    "lng": -1.6007
+  },
+  {
+    "id": "kilwin",
+    "name": "Kilwin",
+    "lat": 12.3902,
+    "lng": -1.59168
+  },
+  {
+    "id": "echangeur-du-nord",
+    "name": "Échangeur du nord",
+    "lat": 12.38537,
+    "lng": -1.55611
+  },
+  {
+    "id": "marche-baskuy",
+    "name": "Marché de Baskuy",
+    "lat": 12.38332,
+    "lng": -1.55292
+  },
+  {
+    "id": "zone-des-ecoles",
+    "name": "Terminus zone des écoles",
+    "lat": 12.37571,
+    "lng": -1.51344,
+    "aliases": ["UJKZ"]
+  },
+  {
+    "id": "district-sanitaire-bogodogo-dr-sonabel",
+    "name": "District sanitaire de Bogodogo DR SONABEL"
+  },
+  {
+    "id": "station-oilybia-grande-mosquee",
+    "name": "Station OILYBIA Grande mosquée de Ouaga",
+    "lat": 12.31638,
+    "lng": -1.52837
   }
 ]
