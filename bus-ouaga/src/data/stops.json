@@ -2,8 +2,8 @@
   {
     "id": "sogel-b",
     "name": "Station SOGEL B",
-    "lat": 12.40033,
-    "lng": -1.44299
+    "lat": 12.34822,
+    "lng": -1.59731
   },
   {
     "id": "palais-justice",
@@ -421,7 +421,9 @@
   },
   {
     "id": "iam-ouaga-2000",
-    "name": "IAM Ouaga 2000"
+    "name": "IAM Ouaga 2000",
+    "lat": 12.34711,
+    "lng": -1.49421
   },
   {
     "id": "echangeur-du-sud",
@@ -512,7 +514,9 @@
     "name": "Terminus zone des écoles",
     "lat": 12.37571,
     "lng": -1.51344,
-    "aliases": ["UJKZ"]
+    "aliases": [
+      "UJKZ"
+    ]
   },
   {
     "id": "district-sanitaire-bogodogo-dr-sonabel",
