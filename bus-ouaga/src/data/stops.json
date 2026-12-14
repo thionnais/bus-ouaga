@@ -45,7 +45,8 @@
     "id": "district-sanitaire-bogodogo",
     "name": "District sanitaire de Bogodogo",
     "lat": 12.34022,
-    "lng": -1.49577
+    "lng": -1.49577,
+    "aliases": ["DR SONABEL", "District sanitaire de Bogodogo DR SONABEL"]
   },
   {
     "id": "siao",
@@ -371,12 +372,7 @@
     "lat": 12.34946,
     "lng": -1.48955
   },
-  {
-    "id": "dr-sonabel",
-    "name": "DR SONABEL",
-    "lat": 12.34022,
-    "lng": -1.49577,
-    "check-data": "node scripts/check-data.mjs"  },
+  
   {
     "id": "ouaga-inter",
     "name": "Ouaga inter",

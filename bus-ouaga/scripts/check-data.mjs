@@ -94,6 +94,19 @@ report("Noms identiques sur plusieurs arrêts (doublons probables)", sameName);
 // ===== 10. CONTRÔLE 6 : arrêts très proches l'un de l'autre =====
 // Deux arrêts à moins de 40 m peuvent être un doublon... ou deux vrais arrêts
 // voisins (comme les "Charles de Gaulle") : c'est à toi de juger.
+
+// Paires déjà vérifiées : deux arrêts voisins, un par sens de circulation
+const KNOWN_NEIGHBORS = [
+  ["av-charles-de-gaulle", "chu-charles-de-gaulle"],
+  ["ost", "carfo-paspanga"],
+  ["maison-du-peuple", "sobca"],
+  ["echangeur-ouaga-2000", "camp-baba-sy"],
+];
+const isKnown = (a, b) =>
+  KNOWN_NEIGHBORS.some(
+    ([x, y]) => (x === a && y === b) || (x === b && y === a),
+  );
+
 const placed = stops.filter(
   (stop) => stop.lat !== undefined && stop.lng !== undefined,
 );
@@ -106,7 +119,7 @@ for (let i = 0; i < placed.length; i++) {
       placed[j].lat,
       placed[j].lng,
     );
-    if (d < 40) {
+    if (d < 40 && !isKnown(placed[i].id, placed[j].id)) {
       close.push(`${placed[i].id} et ${placed[j].id} : ${Math.round(d)} m`);
     }
   }

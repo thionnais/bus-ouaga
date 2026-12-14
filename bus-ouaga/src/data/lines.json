@@ -126,7 +126,7 @@
       "lycee-alliance-chretienne", "pmk", "mosquee-vendredi-pabre"
     ]
   },
-    {
+      {
     "id": "l2",
     "number": "2",
     "category": "urbaine",
@@ -135,25 +135,26 @@
     "via": "rond point de la Patte-d'Oie",
     "stopIds": [
       "yamtenga-lycee-communal", "katre-yare", "mairie-bogodogo",
-      "village-artisanal", "district-sanitaire-bogodogo", "dr-sonabel",
-      "ouaga-inter", "rond-point-patte-doie", "av-basawarga",
-      "chateau-mogho-naba", "station-oilybia", "grande-mosquee-ouaga",
-      "eglise-assemblees-dieu", "naba-koom"
+      "village-artisanal", "district-sanitaire-bogodogo", "ouaga-inter",
+      "rond-point-patte-doie", "av-basawarga", "chateau-mogho-naba",
+      "station-oilybia-grande-mosquee", "eglise-assemblees-dieu", "naba-koom"
     ]
   },
-    {
-    "id": "l2",
-    "number": "2",
+  
+     {
+    "id": "l2b",
+    "number": "2B",
     "category": "urbaine",
-    "from": "Yamtenga",
+    "from": "Balkuy",
     "to": "Terminus Naba Koom",
-    "via": "rond point de la Patte-d'Oie",
     "stopIds": [
-      "yamtenga-lycee-communal", "katre-yare", "mairie-bogodogo",
-      "village-artisanal", "dr-sonabel",
-      "ouaga-inter", "rond-point-patte-doie", "av-basawarga",
-      "chateau-mogho-naba", "station-oilybia-grande-mosquee",
-      "eglise-assemblees-dieu", "naba-koom"
+      "balkuy", "trame-accueil-ouaga-2000", "camp-baba-sy", "iam-ouaga-2000",
+      "echangeur-du-sud", "district-sanitaire-bogodogo", "plan-burkina", "petrofa-zad",
+      "gare-rahimo", "clinique-sandof", "saint-camille",
+      "alimentation-la-surface", "marche-zogona", "zone-du-bois",
+      "chu-yalgado-ouedraogo", "sp-cnls", "ost", "av-independance",
+      "tresor-public", "dg-police-nationale", "sonapost-siege",
+      "maison-du-peuple", "naba-koom"
     ]
   },
     {
@@ -165,7 +166,7 @@
     "via": "échangeur du Nord",
     "stopIds": [
       "drb-bissighin", "carrefour-rimkieta", "kilwin", "echangeur-du-nord",
-      "marche-baskuy", "kolog-naba", "staf-larle", "place-de-la-nation",
+      "marche-baskuy", "lycee-kolog-naba", "staf-cite-brigitte-pros", "place-de-la-nation",
       "maison-du-peuple", "rond-point-nations-unies", "dg-police-nationale",
       "zone-des-ecoles"
     ],
