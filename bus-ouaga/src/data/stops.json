@@ -2,8 +2,8 @@
   {
     "id": "sogel-b",
     "name": "Station SOGEL B",
-    "lat": 12.34822,
-    "lng": -1.59731
+    "lat": 12.39383,
+    "lng": -1.58993
   },
   {
     "id": "palais-justice",
@@ -373,8 +373,10 @@
   },
   {
     "id": "dr-sonabel",
-    "name": "DR SONABEL"
-  },
+    "name": "DR SONABEL",
+    "lat": 12.34022,
+    "lng": -1.49577,
+    "check-data": "node scripts/check-data.mjs"  },
   {
     "id": "ouaga-inter",
     "name": "Ouaga inter",
@@ -411,7 +413,9 @@
   },
   {
     "id": "trame-accueil-ouaga-2000",
-    "name": "Trame d'accueil Ouaga 2000"
+    "name": "Trame d'accueil Ouaga 2000",
+    "lat": 12.32271,
+    "lng": -1.49322
   },
   {
     "id": "camp-baba-sy",
@@ -422,8 +426,8 @@
   {
     "id": "iam-ouaga-2000",
     "name": "IAM Ouaga 2000",
-    "lat": 12.34711,
-    "lng": -1.49421
+    "lat": 12.32731,
+    "lng": -1.50192
   },
   {
     "id": "echangeur-du-sud",
@@ -518,10 +522,7 @@
       "UJKZ"
     ]
   },
-  {
-    "id": "district-sanitaire-bogodogo-dr-sonabel",
-    "name": "District sanitaire de Bogodogo DR SONABEL"
-  },
+ 
   {
     "id": "station-oilybia-grande-mosquee",
     "name": "Station OILYBIA Grande mosquée de Ouaga",
