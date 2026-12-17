@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "check-data": "node scripts/check-data.mjs"
+    "check-data": "node scripts/check-data.mjs",
+    "build-routes": "node scripts/build-routes.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",

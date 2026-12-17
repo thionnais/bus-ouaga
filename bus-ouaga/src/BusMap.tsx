@@ -19,10 +19,16 @@ import { getDayType, getNextDepartures, DAY_LABELS } from "./timetable";
 import { findNearestStops, formatDistance } from "./geo";
 import type { NearbyStop } from "./geo";
 import FloatingPanel from "./FloatingPanel";
+import routesData from "./data/routes.json";
 
 // ===== 2. DONNÉES : on lit les fichiers JSON =====
 const stops = stopsData as Stop[];
 const lines = linesData as Line[];
+// Tracés sur route, calculés par le script (clé = identifiant de la ligne)
+const routes = routesData as Record<
+  string,
+  { key: string; coords: [number, number][] }
+>;
 
 // Dictionnaire pour retrouver un arrêt à partir de son id
 const stopsById = new Map(stops.map((stop) => [stop.id, stop]));
@@ -263,10 +269,14 @@ export default function BusMap() {
           
           {/* Tracé de chaque ligne (seulement avec les arrêts géolocalisés) */}
           {lines.map((line, index) => {
-            const positions = line.stopIds
+            // Positions des arrêts placés (utilisées si le tracé sur route manque)
+            const stopPositions = line.stopIds
               .map((id) => stopsById.get(id))
               .filter(hasCoords)
               .map((stop) => [stop.lat, stop.lng] as [number, number]);
+
+            // On préfère le tracé sur route, sinon des traits droits
+            const positions = routes[line.id]?.coords ?? stopPositions;
 
             const isSelected = line.id === selectedLineId;
             const isVisible = selectedLineId === null || isSelected;

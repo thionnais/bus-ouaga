@@ -42,6 +42,14 @@ export default function AboutPage() {
           appareil uniquement dans votre navigateur, pour calculer les distances.
           Elle n'est ni envoyée ni enregistrée.
         </p>
+        
+        <h2>Tracés des lignes</h2>
+        <p>
+          Les tracés suivent les routes : ils sont calculés avec OSRM, à partir
+          des données OpenStreetMap, en reliant les arrêts dans l'ordre. Ils sont
+          approximatifs : le vrai trajet d'un bus peut différer (sens uniques,
+          rues empruntées, voies réservées).
+        </p>
 
         <h2>Fond de carte</h2>
         <p>
